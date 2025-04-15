@@ -1,3 +1,6 @@
+## ⚙️ Configuration (`config.lua`)
+
+```lua
 Config.Framework = "auto" -- or "qb" / "esx"
 Config.CrateDropInterval = 1800 -- automatic drop every 30 mins
 Config.CrateModel = "prop_box_wood02a_pu"
