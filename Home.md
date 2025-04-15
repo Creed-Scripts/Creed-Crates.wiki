@@ -1,0 +1,2 @@
+🪂 Creed Crates - Documentation
+Creed Crates is a lightweight and powerful airdrop/loot crate system for FiveM. Designed for PvP, gang wars, or black market content. Built to work with QBCore, Qbox, and ESX.
